@@ -1,11 +1,5 @@
 {
   "repos": {
-    "amazonext/LogFlux": {
-      "additions": 1930,
-      "commits": 20,
-      "deletions": 537,
-      "head_oid": "aa976f7b7e44c94d23e1642676be1a75e401b05f"
-    },
     "lucasonline0/Avaliacao-Candidatos-PSS-SEDUC": {
       "additions": 34861,
       "commits": 85,
@@ -58,7 +52,7 @@
       "additions": 2477,
       "commits": 69,
       "deletions": 1304,
-      "head_oid": "3a8c14c740be56c3add755872fe6310a98b86479"
+      "head_oid": "1a6daac6427908dd102718ae706feb73594f0ed6"
     },
     "lucasonline0/opl-linux-toolbox": {
       "additions": 8631,
