@@ -43,16 +43,16 @@
       "head_oid": "8f932d9f18b6084b6f67e5bc9dd3bd59053f9338"
     },
     "lucasonline0/cress": {
-      "additions": 35555,
-      "commits": 239,
+      "additions": 35769,
+      "commits": 241,
       "deletions": 3628,
-      "head_oid": "ed9ad93d0d2926374a8660760b11a6341aed8e41"
+      "head_oid": "343ef879d43d6811847165a19b5cd1e768edc4c5"
     },
     "lucasonline0/lucasonline0": {
       "additions": 2477,
       "commits": 69,
       "deletions": 1304,
-      "head_oid": "63aa7cb1403fc3526c0e2a65ddaa010bf847e26f"
+      "head_oid": "aea47caacf7e6389022699b8aa14b5a89e0cab17"
     },
     "lucasonline0/opl-linux-toolbox": {
       "additions": 8631,
